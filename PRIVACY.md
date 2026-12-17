@@ -16,6 +16,6 @@ Side Brain has no server of its own. Its maker receives no recordings, transcrip
 
 **Google user data.** Information received from Google APIs is used only to provide the features above. It is not sold, used for advertising, or shared with anyone else. The app's use of it follows the Google API Services User Data Policy, including the Limited Use requirements.
 
-**Deleting your data.** "Clear everything on this phone" in Settings removes everything the app keeps on the phone. Delete files in your Drive as you would any other file. To remove the private app area, open Google Drive on the web, then Settings, Manage apps, Side Brain, Delete hidden app data. You can end the app's access at myaccount.google.com/permissions.
+**Deleting your data.** "Clear everything on this phone" in Settings removes everything the app keeps on the phone. Each recording has a Delete button, which removes it from the phone only or also moves its folder in your Drive to the bin. You can also delete files in your Drive as you would any other file. To remove the private app area, open Google Drive on the web, then Settings, Manage apps, Side Brain, Delete hidden app data. You can end the app's access at myaccount.google.com/permissions.
 
 **Contact.** The support address shown on the Google sign-in screen.
