@@ -4,7 +4,7 @@ Last updated: 19 December 2026
 
 Side Brain has no server of its own. Its maker receives no recordings, transcripts, summaries, keys or usage data.
 
-**What the app records.** Sound from the microphone, only after you start a recording and until you stop it, or it stops itself after an hour without speech, on a low battery or when the phone is nearly full. Android shows a notification and a microphone indicator while it records.
+**What the app records.** Sound from the microphone, only after you start a recording and until you stop it, or it stops itself after an hour without speech, on a low battery or when the phone is nearly full. Android shows a notification and a microphone indicator while it records. If you turn on "Bluetooth microphone", the sound comes from the microphone of your connected earphones instead of the phone's; while such a recording runs, Android treats the earphones as if they were on a call.
 
 **Where it goes.**
 - Your Google Drive: audio, transcript, summary, notes and a small index file, in the folder you choose. If you tell the app which speaker is you, your own words from each recording are also kept as a text file in a folder called "My thinking" there. The app can see only files it created and folders you pick.
